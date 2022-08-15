@@ -15,7 +15,7 @@ However, in many cases, an important contributor to these deposits can be a mech
 They are generally relatively rich in ore and mainly stratiform in shape. Close-up, they are made of alternating layers of rock and sediment.
 
 ### VMS (Volcanogenic Massive Sulfide) / VHMS (Volcanogenic-Hosted Massive Sulfide)
-Similar to SEDEX in that it comes from volcanoes under the ocean, this type of ore deposit differs in that instead of individual particles of ores settling on the seafloor together with sediment, in this case the underwater volcanoes just directly dump out sulfide ore-rich lava, which settles in depressions on the seafloor. Tectonic activity then moves these up to be accessible by humans. Mainly stratiform. Some exploration to try to mine these directly from the seafloor has been done, but it was deemed too uneconomical to mine.
+Similar to SEDEX in that it comes from volcanoes under the ocean, this type of ore deposit differs in that instead of individual particles of ores settling on the seafloor together with sediment, in this case the underwater volcanoes just directly dump out sulfide ore-rich lava, which settles in depressions on the seafloor. Tectonic activity then moves these up to be accessible by humans. Mainly stratiform. Some exploration to try to mine some of these deposits that have not been moved onto land by tectonic activity has been done, but it was deemed too uneconomical compared to simply mining the ones on land.
 
 ### MVT (Mississippi Valley-Type)
 MVT deposits form when tectonic mountain-forming processes channel metal-bearing fluids into the carbonate rock-based foreland basins of mountain ranges. They are rich in ore and are very economical to mine.
