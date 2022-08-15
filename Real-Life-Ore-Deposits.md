@@ -8,7 +8,7 @@ In a tectonic subduction zone (generally an oceanic plate sliding under a contin
 The combined pressure of the both processes makes the rocks above the magma chamber crack and the fluids escape through said cracks. As they get further away from the heat source, they cool down, and the dissolved minerals start to mineralize within the cracks.
 
 ### Epithermal
-Epithermal deposits have a similar origin as hydrothermal ones. The difference is that these form close to the surface which is further away from the magma chamber so it's colder. They are split into two types:
+Epithermal deposits have a similar origin as hydrothermal ones. The difference is that these form close to the surface which is further away from the magma chamber so it's colder compared to hydrothermal deposit. Since they are so close to the surface, oftentimes, the fluids will actually break through the surface. This is called a hot spring and happens at places like Yellowstone. They are split into two types:
 - Low-Sulfide, that are particularly far away from the chamber
 - High-Sulfide, that are closer to the chamber
 
