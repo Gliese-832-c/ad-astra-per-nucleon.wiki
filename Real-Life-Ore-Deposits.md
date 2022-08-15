@@ -7,6 +7,13 @@ In a tectonic subduction zone (generally an oceanic plate sliding under a contin
 
 The combined pressure of the both processes makes the rocks above the magma chamber crack and the fluids escape through said cracks. As they get further away from the heat source, they cool down, and the dissolved minerals start to mineralize within the cracks.
 
+### Epithermal
+Epithermal deposits have a similar origin as hydrothermal ones. The difference is that these form close to the surface which is further away from the magma chamber so it's colder. They are split into two types:
+- Low-Sulfide, that are particularly far away from the chamber
+- High-Sulfide, that are closer to the chamber
+
+Technically, it's more of a spectrum with various levels of intermediate-sulfide variations.
+
 ### SEDEX (Sedimentary Exhalative) / Sediment-Hosted Massive Sulfide (SHMS)
 Mainly, this type of ore deposit forms in a similar way to hydrothermal/porphyry deposits. The main difference is that the heat source/magma chamber is under the ocean as opposed to under dry land, and the minerals in the hydrothermal fluids settle on the seafloor instead of mineralizing within cracks in rocks.
 
