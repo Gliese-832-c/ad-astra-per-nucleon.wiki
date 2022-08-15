@@ -19,3 +19,9 @@ Similar to SEDEX in that it comes from volcanoes under the ocean, this type of o
 
 ### MVT (Mississippi Valley-Type)
 MVT deposits form when tectonic mountain-forming processes channel metal-bearing fluids into the carbonate rock-based foreland basins of mountain ranges. They are rich in ore and are very economical to mine.
+
+### Magmatic
+Magmatic deposits form directly inside of a magma chamber. There's three types:
+- Gravitational: Since different minerals have different melting points, as the magma chamber cools, certain minerals will crystallize before others. Some of these minerals are heavier than the main liquid, so they sink and settle at the bottom of the chamber.
+- Immiscible: Different minerals have different chemical properties. Certain minerals, such as some sulfidic ores will clump together, similar to droplets of oil in a glass of water. This will continue until the whole magma chamber separates into two (or more) phases. The sulfidic mass of mineral is denser than the main liquid, so it will settle at the bottom of the chamber.
+- Differentiation: When the magma crystallizes, certain, more rare elements that are a part of the magma will not crystallize together due to their different chemistry. They are forced out of the parts of the chamber that crystallize. Essentially, as more and more minerals crystallize, the remaining mass will be highly enriched with these rare elements, and when it finally crystallizes last, can be concentrated/big enough to be mined as an ore deposit.
