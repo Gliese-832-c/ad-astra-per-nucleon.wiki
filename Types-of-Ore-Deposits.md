@@ -17,7 +17,7 @@ We will only do this if we can actually make it work, but:
 - Porphyry Copper
 - Porphyry Copper-Gold
 - Porphyry Copper-Molybdenum
-- Porphyry Molybdenum
+- Porphyry Molybdenum <br>
 ⤷ Spawns in granite mountains (That's the closest approximation to how it works in real life that we can achieve due to technical reasons) <br>
 ⤷ Porphyry deposits consist of richer ore layers closer to the top <br>
 ⤷ Rather large
