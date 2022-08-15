@@ -1,7 +1,10 @@
 List of real life ore deposit types:
 
 ### Hydrothermal / Porphyry
-In a tectonic subduction zone (generally an oceanic plate sliding under a continental one), the heat can melt the mantle. Two things can then happen: 1, the melt will first start to cool slowly, which allows certain minerals to crystallize out, thus enriching the rest of the melt. The crystals also have a lower density than their molten counterpart, which builds up pressure. Secondly, hydrothermal fluids (mainly superheated groundwater) then proceed to go into the magma chamber where they dissolve minerals including ores. These fluids initially stay in (i.e. at the top of) the chamber, but that, too, builds up pressure. Combined with the crystallization, this finally makes the rocks above crack and the fluids escape through said cracks. As they get further away from the source of heat, they cool down, and the dissolved minerals start to mineralize.
+In a tectonic subduction zone (generally an oceanic plate sliding under a continental one), the heat can melt the mantle. When that happens, two things can follow:
+- The melt will start to cool slowly, which allows certain minerals to crystallize out, thus enriching the rest of the melt. The crystals have a lower density than their molten counterpart, which builds up pressure.
+- Hydrothermal fluids then proceed to go into the magma chamber where they dissolve minerals including sulfidic ores. These fluids initially stay in at the top of the chamber, but like the crystallization mentioned above, this builds up pressure.
+The combined pressure of the both processes makes the rocks above the magma chamber crack and the fluids escape through said cracks. As they get further away from the heat source, they cool down, and the dissolved minerals start to mineralize within the cracks.
 
 ### SEDEX (Sedimentary Exhalative) / Sediment-Hosted Massive Sulfide (SHMS)
 Mainly, this type of ore deposit forms in a similar way to hydrothermal/porphyry deposits. The main difference is that the heat source/magma chamber is under the ocean as opposed to under dry land, and the minerals in the hydrothermal fluids settle on the seafloor instead of mineralizing within cracks in rocks.
